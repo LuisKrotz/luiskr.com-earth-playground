@@ -7,7 +7,6 @@ import { THEME_CSS_PROPS } from '@core/tokens/css/theme.js'
 import _store from '@core/store.js'
 
 import { CheckboxWebGL } from '@earth/space/checkbox-webgl.js'
-import '@website/components/feedback/CookieBanner.js'
 
 import { attachMock2D } from '@tests/fixtures/mock-webgl.js'
 import { TEST_COLORS, TEST_TEXT } from '@tests/fixtures/test-constants.js'
